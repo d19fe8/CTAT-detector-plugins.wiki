@@ -1,19 +1,5 @@
 ![CTAT Analytics](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/CTATMeetsLearningAnalytics_GIT.png)
 
-## Table of Contents  
-[Upcoming features](#upcoming) <br/> 
-
-**Detectors:** <br/> 
-- [Most stable detectors](#moststable) <br/> 
-- [In-development](#indevelopment) <br/> 
-- [Detector wishlist](#wishlist)
-
-<a name="ctatmain"></a> <a name="upcoming"></a> <a name="moststable"></a> <a name="indevelopment"></a> <a name="howtotest"></a> <a name="wishlist"></a>
-
-**Note:** in general, detectors in this repository are currently still under development! Detectors that are currently most stable are listed under: [Most stable detectors](#moststable) <br/>
-
-_______________________________
-
 ## Upcoming features
 
 - **Integrated detector development and testing tools**
@@ -27,6 +13,8 @@ _______________________________
 - **Detector update tutor state --> enable inner loop adaptivity based on detectors** (already implemented, but currently disabled)
 
 ## Most stable detectors
+
+In general, detectors in this repository are currently still under development! Detectors that are currently most stable are:
 
 - **current-step error count**
 	- Description: keeps a running count of attempts on each step in an interface
