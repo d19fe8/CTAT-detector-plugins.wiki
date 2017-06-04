@@ -1,5 +1,10 @@
 ![CTAT Analytics](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/CTATMeetsLearningAnalytics_GIT.png)
 
+**Check out the official Cognitive Tutor Authoring Tools (CTAT) wiki to learn how to author your own intelligent tutoring systems:**
+https://github.com/CMUCTAT/CTAT/wiki
+
+**Try building your own real-time dashboard using this guide (note: this guide is a live document):** https://docs.google.com/document/d/1irGzgmuuHgFhWENgWAdYaXeMdWN3MnzVe4dy6d3Gkyk/edit?usp=sharing]
+
 ## Upcoming features
 
 - **Integrated detector development and testing tools**
