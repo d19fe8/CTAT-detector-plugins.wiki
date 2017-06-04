@@ -1,5 +1,4 @@
-Welcome to the CTAT Detector Plugins wiki!
-
+![CTAT Analytics](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/CTATMeetsLearningAnalytics_GIT.png)
 
 ## Table of Contents  
 [Upcoming features](#upcoming) <br/> 
