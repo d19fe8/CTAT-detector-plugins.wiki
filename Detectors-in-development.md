@@ -1,6 +1,6 @@
 # In-development detectors
 
-## Teacher-requested alerts
+## Teacher-requested alerts (Project Lumilo)
 
 ### "Critical" struggle (unproductive struggle and/or frustrated student)
 - **Examples of teachers' imagined response actions:**
