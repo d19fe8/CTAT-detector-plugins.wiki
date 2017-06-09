@@ -4,7 +4,10 @@
 
 ### ( ❓ ) "Critical" struggle ('unproductive struggle' and/or frustrated student)
 - **Examples of teachers' imagined response actions:**
-    - ...
+    - Assess areas of difficulty to provide more targeted help
+    - Help student directly
+    - Pair student with a 'peer expert' who is expected to be doing well in the student's area of struggle
+    - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
 - **Potential operationalizations (alert policies):**
     - ...
     - ...
@@ -21,7 +24,10 @@
 
 ### ( ❔ ) Struggle (but not frustrated and not identifiably 'unproductive' struggle)
 -  **Examples of teachers' imagined response actions:**
-    - ...
+    - Quick drill-down: assess whether student might benefit from teacher or peer's help (rather than being left to overcome struggle alone); assess areas of difficulty to provide more targeted help
+    - Help student directly
+    - Pair student with a 'peer expert' who is expected to be doing well in the student's area of struggle
+    - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
 - **Potential operationalizations (alert policies):**
     - ...
     - ...
