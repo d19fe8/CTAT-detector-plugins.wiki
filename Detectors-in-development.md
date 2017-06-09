@@ -41,7 +41,9 @@
     - ...
 
 ### System "misuse" (formerly: "gaming", "hint misuse", and/or "careless error-making")
--  **Examples of teachers' imagined response actions:** diagnose what student is really doing and take action accordingly - e.g., tell student to stop misusing the system, or _help the student learn how to use the system properly_
+-  **Examples of teachers' imagined response actions:** diagnose what student is really doing and take action accordingly - e.g., 
+    - tell student to stop misusing the system
+    - if "misuse" arises from lack of interface knowledge (e.g., unaware of proper input format or the existence of a 'hint' button), help the student learn how to use the system properly
 - Potential operationalizations (alert policies):
     - ...
 - **Potential detector components:**
