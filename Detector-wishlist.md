@@ -1,6 +1,4 @@
-Feeling charitable? :)
-
-Take a shot at creating one of the detectors below, for a chance to see it put into a running tutoring system or dashboard!
+Take a shot at creating one of the detectors below, for a chance to see it put into some running tutoring systems and dashboards! :)
 
 
 ## Detector wishlist
