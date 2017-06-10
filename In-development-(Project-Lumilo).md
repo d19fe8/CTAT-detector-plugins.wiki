@@ -90,6 +90,19 @@
 		- Outputs:
 
 ______________________________________________
+## Teacher-requested displays
+
+### Student-level 'current problem'
+
+### Student-level 'areas of struggle'
+
+### Class-level 'low mastery, high practice'
+
+### Class-level 'common errors'
+
+______________________________________________
+# ARCHIVE
+
 ## Error categorizers
 [Documentation](https://github.com/d19fe8/CTAT-detector-plugins/tree/master/HTML/Assets/Detectors/error_categorizers)
 
