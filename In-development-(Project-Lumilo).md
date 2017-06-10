@@ -93,13 +93,64 @@ ______________________________________________
 ## Teacher-requested displays
 
 ### Student-level 'current problem'
+-  **Examples of teachers' imagined response actions:**
+    -
+    -
+- **Potential display update policies:**
+    - ...
+    - ...
+- **Potential detector components:**
+    - **__________________**  [link]
+	    - Description:
+	    - Outputs:
+    - **__________________**  [link]
+	    - Description:
+	    - Outputs:
 
 ### Student-level 'areas of struggle'
+-  **Examples of teachers' imagined response actions:**
+    -
+    -
+- **Potential display update policies:**
+    - ...
+    - ...
+- **Potential detector components:**
+    - **__________________**  [link]
+	    - Description:
+	    - Outputs:
+    - **__________________**  [link]
+	    - Description:
+	    - Outputs:
 
 ### Class-level 'low mastery, high practice'
+-  **Examples of teachers' imagined response actions:**
+    -
+    -
+- **Potential display update policies:**
+    - ...
+    - ...
+- **Potential detector components:**
+    - **__________________**  [link]
+	    - Description:
+	    - Outputs:
+    - **__________________**  [link]
+	    - Description:
+	    - Outputs:
 
 ### Class-level 'common errors'
-
+-  **Examples of teachers' imagined response actions:**
+    -
+    -
+- **Potential display update policies:**
+    - ...
+    - ...
+- **Potential detector components:**
+    - **__________________**  [link]
+	    - Description:
+	    - Outputs:
+    - **__________________**  [link]
+	    - Description:
+	    - Outputs:
 ______________________________________________
 # ARCHIVE
 
