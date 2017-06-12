@@ -6,8 +6,8 @@ i.e., for each student, if multiple alerts are active, show the highest priority
 - Best-guess based on analysis so far: Critical struggle > Idle > System misuse > Struggle > Student doing well
 - Always show "invisible hand raises" if student makes a request (these appear next to [i.e., in addition to] the student's main indicator)
 
-## Max. alerts to show (not including "invisible hand raises")
-- 4-5
+## Max. alerts to show at any one time, by default (not including "invisible hand raises")
+- 4-5 (but appears best to make this teacher configurable)
 ____________________________________________________________________________
 
 ## Teacher-requested alerts (Project Lumilo: student indicators)
