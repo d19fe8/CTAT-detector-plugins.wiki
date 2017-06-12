@@ -3,7 +3,7 @@
 ## Conflict resolution (priority structure) across alerts 
 i.e., for each student, if multiple alerts are active, show the highest priority one by default ... and if more than the maximum number of students have alerts active at the same time, decide which ones to show based on the priority structure
 - Based on teacher policies (self-reported alert preferences): _________________________________________
-- Guess based on analysis so far: Critical struggle > Idle > System misuse > Struggle > Student doing well
+- Best-guess based on analysis so far: Critical struggle > Idle > System misuse > Struggle > Student doing well
 - Always show "invisible hand raises" if student makes a request (these appear next to [i.e., in addition to] the student's main indicator)
 
 ## Max. alerts to show (not including "invisible hand raises")
