@@ -89,6 +89,18 @@
 		- Description:
 		- Outputs:
 
+### ( ✋ ) Invisible hand raise
+- **Examples of teachers' imagined response actions:**
+    - Assess areas of difficulty to provide more targeted help
+    - Help student directly
+- **Potential operationalizations (alert policies):**
+    - If T: show raised hand symbol next to main indicator
+    - If F: do not show raised hand symbol next to main indicator
+- **Potential detector components:**
+    - **IsRaisingHand**  [link]
+         - Description: returns T if a student is raising their invisible hand, returns F otherwise
+         - Outputs: T/F
+
 ______________________________________________
 ## Teacher-requested displays
 
