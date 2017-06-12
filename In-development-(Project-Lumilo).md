@@ -1,6 +1,16 @@
 # In-development detectors
 
-## Teacher-requested alerts (Project Lumilo)
+## Conflict resolution (priority structure) across alerts 
+i.e., for each student, if multiple alerts are active, show the highest priority one by default ... and if more than the maximum number of students have alerts active at the same time, decide which ones to show based on the priority structure
+- Based on teacher policies (self-reported alert preferences): _________________________________________
+- Guess based on analysis so far: Critical struggle > Idle > System misuse > Struggle > Student doing well
+- Always show "invisible hand raises" if student makes a request (these appear next to [i.e., in addition to] the student's main indicator)
+
+## Max. alerts to show (not including "invisible hand raises")
+- 4-5
+____________________________________________________________________________
+
+## Teacher-requested alerts (Project Lumilo: student indicators)
 
 ### ( ❓ ) "Critical" struggle ('unproductive struggle' and/or frustrated student)
 - **Examples of teachers' imagined response actions:**
@@ -8,7 +18,7 @@
     - Help student directly
     - Pair student with a 'peer expert' who is expected to be doing well in the student's area of struggle
     - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
-- **Potential operationalizations (alert policies):**
+- **Potential operationalizations:**
     - ...
     - ...
 - **Potential detector components:**
@@ -28,7 +38,7 @@
     - Help student directly
     - Pair student with a 'peer expert' who is expected to be doing well in the student's area of struggle
     - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
-- **Potential operationalizations (alert policies):**
+- **Potential operationalizations:**
     - ...
     - ...
 - **Potential detector components:**
@@ -44,7 +54,7 @@
     - if student seems to have 'simply gone off task', help direct student's attention back to the task at hand
     - if student seems to be idle due to reaching an impasse, help student overcome the struggle that led to idleness
     - if student is idle because of personal problems, offer emotional support and potentially excuse student from class activities for the day
-- **Potential operationalizations (alert policies):**
+- **Potential operationalizations:**
     - ...
     - ...
 - **Potential detector components:**
@@ -59,7 +69,7 @@
 -  **Examples of teachers' imagined response actions:** diagnose what student is really doing and take action accordingly - e.g., 
     - tell student to stop misusing the system
     - if "misuse" arises from lack of interface knowledge (e.g., unaware of proper input format or the existence of a 'hint' button), help the student learn how to use the system properly
-- **Potential operationalizations (alert policies):**
+- **Potential operationalizations:**
     - ...
     - ...
 - **Potential detector components:**
@@ -78,7 +88,7 @@
     - praise/reward the student
     - judge whether student is 'advanced' and should be moved to more challenging material than this ITS
     - judge whether the student might be 'cheating', and take action accordingly
-- **Potential operationalizations (alert policies):**
+- **Potential operationalizations:**
     - ...
     - ...
 - **Potential detector components:**
@@ -89,13 +99,16 @@
 		- Description:
 		- Outputs:
 
+______________________________________________
+## Teacher-requested communication channels
+
 ### ( ✋ ) Invisible hand raise
 - **Examples of teachers' imagined response actions:**
     - Assess areas of difficulty to provide more targeted help
     - Help student directly
-- **Potential operationalizations (alert policies):**
-    - If T: show raised hand symbol next to main indicator
-    - If F: do not show raised hand symbol next to main indicator
+- **Potential operationalizations:**
+    - ...
+    - ...
 - **Potential detector components:**
     - **IsRaisingHand**  [link]
          - Description: returns T if a student is raising their invisible hand, returns F otherwise
