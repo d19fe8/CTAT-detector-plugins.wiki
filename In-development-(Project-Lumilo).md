@@ -10,6 +10,8 @@ i.e., for each student, if multiple alerts are active, show the highest priority
 - 4-5 (but appears best to make this teacher configurable)
 ____________________________________________________________________________
 
+In general detector output is a comma-delimited string, where the first item is a boolean, and the next item is a string containing extra, potentially useful info for the teacher
+
 ## Teacher-requested alerts (Project Lumilo: student indicators)
 
 ### ( ❓ ) "Critical" struggle ('unproductive struggle' and/or frustrated student)
@@ -20,22 +22,23 @@ ____________________________________________________________________________
     - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
 - **Potential operationalizations (composite detectors):**
     - **critical-struggle** [link] := (wheel-spinning) **or** (frustrated) **or** (many-incorrects-on-current-problem)
+        - Outputs: boolean, elapsed time
 - **Potential detector components:**
     - **Wheel-spinning detectors**
         - **Wheel-spinning detector (simple)**  [link]
              - Description:
-             - Outputs: <boolean>
+             - Outputs: boolean
         - **Wheel-spinning detector (predictive stability)**  [link]
             - Description:
-            - Outputs: <boolean>
+            - Outputs: boolean
     - **'Many' incorrects on current problem**  [link]
          - Description:
          - Free parameters: alert threshold for # incorrect attempts on current problem
-         - Outputs: <boolean>
+         - Outputs: boolean
     - **Frustration detectors**
         - **Frustration detector**  [link]
              - Description:
-             - Outputs: <boolean>
+             - Outputs: boolean
 
 ### ( ❔ ) Struggle (but not frustrated and not identifiably 'unproductive' struggle)
 -  **Examples of teachers' imagined response actions:**
@@ -45,15 +48,16 @@ ____________________________________________________________________________
     - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
 - **Potential operationalizations (composite detectors):**
     - ...
+        - Outputs: boolean, elapsed time
 - **Potential detector components:**
     - **High recent error rate (sliding window)**  [link]
 	    - Description:
             - Free parameters: sliding window size
-            - Outputs: <boolean>, "lots of errors"
+            - Outputs: boolean, "lots of errors"
     - **Spending an 'unusually long time' on the same problem**  [link]
 	    - Description:
             - Free parameters: what constitutes an 'unusually long time'?
-	    - Outputs: <boolean>, <elapsed time>
+	    - Outputs: boolean, elapsed time
 
 ### ( 💤 ) Idle 
 -  **Examples of teachers' imagined response actions:** teacher can attempt to diagnose cause of idleness and take action accordingly - e.g., 
@@ -65,7 +69,7 @@ ____________________________________________________________________________
 		- Description:
                 - Free parameters: threshold for initially showing "idleness" alert 
                     - 25s?
-		- Outputs: <boolean>, <time elapsed> 
+		- Outputs: boolean, elapsed time 
                     - where time-elapsed might take on the values: ("> 25 s", "> 45 s", "> 1 min", "> 2 min", "> 5 min")
 
 
@@ -75,14 +79,15 @@ ____________________________________________________________________________
     - if "misuse" arises from lack of interface knowledge (e.g., unaware of proper input format or the existence of a 'hint' button), help the student learn how to use the system properly
 - **Potential operationalizations:**
     - System misuse := (frequent hint abuse) or (gaming-the-system)
+        - Outputs: boolean
 - **Potential detector components:**
     - **frequent hint abuse**  [link]
 		- Description:
                 - Free parameters: "frequency" threshold
-		- Outputs: <boolean>
+		- Outputs: boolean
     - **a cognitive gaming-the-system detector**  [link]
 		- Description:
-		- Outputs: <boolean>
+		- Outputs: boolean
 
 ### ( 😃 )  Student is doing very well! 
 -  **Examples of teachers' imagined response actions:** 
@@ -91,15 +96,16 @@ ____________________________________________________________________________
     - judge whether the student might be 'cheating', and take action accordingly
 - **Potential operationalizations (composite detectors or aggregators):**
     - ...
+        - Outputs: boolean
 - **Potential detector components:**
     - **Higher (average skill mastery) than 'most of' the class**  [link]
 		- Description:
                 - Free parameters: what percentile defines "higher... than 'most of'"
-		- Outputs:
+		- Outputs: boolean
     - **Greater # of skills mastered than 'most of' the class**  [link]
 		- Description:
                 - Free parameters: what percentile defines "higher... than 'most of'"
-		- Outputs:
+		- Outputs: boolean
 
 ______________________________________________
 ## Teacher-requested communication channels
@@ -111,7 +117,7 @@ ______________________________________________
 - **Operationalization**
     - **IsRaisingHand**  [link]
          - Description: returns T if a student is raising their invisible hand, returns F otherwise
-         - Outputs: <boolean>
+         - Outputs: boolean
 
 ______________________________________________
 ## Teacher-requested displays
