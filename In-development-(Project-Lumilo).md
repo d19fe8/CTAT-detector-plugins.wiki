@@ -45,51 +45,46 @@ ____________________________________________________________________________
     - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
 - **Potential operationalizations (composite detectors):**
     - ...
-    - ...
 - **Potential detector components:**
     - **High recent error rate (sliding window)**  [link]
 	    - Description:
             - Free parameters: sliding window size
-            - Outputs:
-    - **__________________**  [link]
+            - Outputs: <boolean>, "lots of errors"
+    - **Spending an 'unusually long time' on the same problem**  [link]
 	    - Description:
-	    - Outputs:
+            - Free parameters: what constitutes an 'unusually long time'?
+	    - Outputs: <boolean>, <elapsed time>
 
 ### ( 💤 ) Idle 
 -  **Examples of teachers' imagined response actions:** teacher can attempt to diagnose cause of idleness and take action accordingly - e.g., 
     - if student seems to have 'simply gone off task', help direct student's attention back to the task at hand
     - if student seems to be idle due to reaching an impasse, help student overcome the struggle that led to idleness
     - if student is idle because of personal problems, offer emotional support and potentially excuse student from class activities for the day
-- **Potential operationalizations (composite detectors):**
-    - ...
-    - ...
-- **Potential detector components:**
-    - **__________________**  [link]
+- **Operationalization:**
+    - **idleness**  [link]
 		- Description:
-		- Outputs:
-    - **__________________**  [link]
-		- Description:
-		- Outputs:
+                - Free parameters: threshold for initially showing "idleness" alert 
+                    - 25s?
+		- Outputs: <boolean>, <time elapsed> 
+                    - where time-elapsed might take on the values: ("> 25 s", "> 45 s", "> 1 min", "> 2 min", "> 5 min")
+
 
 ### ( ⚠️ )  System "misuse" (formerly: "gaming", "hint misuse", and/or "careless error-making")
 -  **Examples of teachers' imagined response actions:** diagnose what student is really doing and take action accordingly - e.g., 
     - tell student to stop misusing the system
     - if "misuse" arises from lack of interface knowledge (e.g., unaware of proper input format or the existence of a 'hint' button), help the student learn how to use the system properly
 - **Potential operationalizations:**
-    - ...
-    - ...
+    - System misuse := (frequent hint abuse) or (gaming-the-system)
 - **Potential detector components:**
-    - **__________________**  [link]
+    - **frequent hint abuse**  [link]
 		- Description:
-		- Outputs:
-    - **__________________**  [link]
+                - Free parameters: "frequency" threshold
+		- Outputs: <boolean>
+    - **a cognitive gaming-the-system detector**  [link]
 		- Description:
-		- Outputs:
-    - **a cognitive gaming detector**  [link]
-		- Description:
-		- Outputs:
+		- Outputs: <boolean>
 
-### ( 😃 )  Student is doing well! 
+### ( 😃 )  Student is doing very well! 
 -  **Examples of teachers' imagined response actions:** 
     - praise/reward the student
     - judge whether student is 'advanced' and should be moved to more challenging material than this ITS
