@@ -18,19 +18,24 @@ ____________________________________________________________________________
     - Help student directly
     - Pair student with a 'peer expert' who is expected to be doing well in the student's area of struggle
     - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
-- **Potential operationalizations:**
-    - ...
-    - ...
+- **Potential operationalizations (composite detectors):**
+    - **critical-struggle** [link] := (wheel-spinning) **or** (frustrated) **or** (many-incorrects-on-current-problem)
 - **Potential detector components:**
-    - **Simple wheel-spinning detector 1**  [link]
+    - **Wheel-spinning detectors**
+        - **Wheel-spinning detector (simple)**  [link]
+             - Description:
+             - Outputs: <boolean>
+        - **Wheel-spinning detector (predictive stability)**  [link]
+            - Description:
+            - Outputs: <boolean>
+    - **'Many' incorrects on current problem**  [link]
          - Description:
-         - Outputs:
-    - **Frustration detector**  [link]
-         - Description:
-         - Outputs:
-    - **Predictive stability or predictive similarity**  [link]
-         - Description:
-         - Outputs:
+         - Free parameters: alert threshold for # incorrect attempts on current problem
+         - Outputs: <boolean>
+    - **Frustration detectors**
+        - **Frustration detector**  [link]
+             - Description:
+             - Outputs: <boolean>
 
 ### ( ❔ ) Struggle (but not frustrated and not identifiably 'unproductive' struggle)
 -  **Examples of teachers' imagined response actions:**
@@ -38,13 +43,14 @@ ____________________________________________________________________________
     - Help student directly
     - Pair student with a 'peer expert' who is expected to be doing well in the student's area of struggle
     - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
-- **Potential operationalizations:**
+- **Potential operationalizations (composite detectors):**
     - ...
     - ...
 - **Potential detector components:**
-    - **__________________**  [link]
+    - **High recent error rate (sliding window)**  [link]
 	    - Description:
-	    - Outputs:
+            - Free parameters: sliding window size
+            - Outputs:
     - **__________________**  [link]
 	    - Description:
 	    - Outputs:
@@ -54,7 +60,7 @@ ____________________________________________________________________________
     - if student seems to have 'simply gone off task', help direct student's attention back to the task at hand
     - if student seems to be idle due to reaching an impasse, help student overcome the struggle that led to idleness
     - if student is idle because of personal problems, offer emotional support and potentially excuse student from class activities for the day
-- **Potential operationalizations:**
+- **Potential operationalizations (composite detectors):**
     - ...
     - ...
 - **Potential detector components:**
@@ -88,15 +94,16 @@ ____________________________________________________________________________
     - praise/reward the student
     - judge whether student is 'advanced' and should be moved to more challenging material than this ITS
     - judge whether the student might be 'cheating', and take action accordingly
-- **Potential operationalizations:**
-    - ...
+- **Potential operationalizations (composite detectors or aggregators):**
     - ...
 - **Potential detector components:**
-    - **__________________**  [link]
+    - **Higher (average skill mastery) than 'most of' the class**  [link]
 		- Description:
+                - Free parameters: what percentile defines "higher... than 'most of'"
 		- Outputs:
-    - **__________________**  [link]
+    - **Greater # of skills mastered than 'most of' the class**  [link]
 		- Description:
+                - Free parameters: what percentile defines "higher... than 'most of'"
 		- Outputs:
 
 ______________________________________________
@@ -106,13 +113,10 @@ ______________________________________________
 - **Examples of teachers' imagined response actions:**
     - Assess areas of difficulty to provide more targeted help
     - Help student directly
-- **Potential operationalizations:**
-    - ...
-    - ...
-- **Potential detector components:**
+- **Operationalization**
     - **IsRaisingHand**  [link]
          - Description: returns T if a student is raising their invisible hand, returns F otherwise
-         - Outputs: T/F
+         - Outputs: <boolean>
 
 ______________________________________________
 ## Teacher-requested displays
