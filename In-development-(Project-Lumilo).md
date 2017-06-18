@@ -25,18 +25,18 @@ In general detector output is a comma-delimited string, where the first item is 
         - Outputs: boolean, elapsed time
 - **Potential detector components:**
     - **Wheel-spinning detectors**
-        - **Wheel-spinning detector (simple)**  [link]
+        - **Wheel-spinning detector (simple)** 
              - Description:
              - Outputs: boolean
-        - **Wheel-spinning detector (predictive stability)**  [link]
+        - **Wheel-spinning detector (predictive stability)** 
             - Description:
             - Outputs: boolean
-    - **'Many' incorrects on current problem**  [link]
+    - **'Many' incorrects on current problem** 
          - Description:
          - Free parameters: alert threshold for # incorrect attempts on current problem
          - Outputs: boolean
     - **Frustration detectors**
-        - **Frustration detector**  [link]
+        - **Frustration detector** 
              - Description:
              - Outputs: boolean
 
@@ -50,11 +50,11 @@ In general detector output is a comma-delimited string, where the first item is 
     - ...
         - Outputs: boolean, elapsed time
 - **Potential detector components:**
-    - **High recent error rate (sliding window)**  [link]
+    - **High recent error rate (sliding window)** 
 	    - Description:
             - Free parameters: sliding window size
             - Outputs: boolean, "lots of errors"
-    - **Spending an 'unusually long time' on the same problem**  [link]
+    - **Spending an 'unusually long time' on the same problem**  
 	    - Description:
             - Free parameters: what constitutes an 'unusually long time'?
 	    - Outputs: boolean, elapsed time
@@ -81,11 +81,11 @@ In general detector output is a comma-delimited string, where the first item is 
     - System misuse := (frequent hint abuse) or (gaming-the-system)
         - Outputs: boolean
 - **Potential detector components:**
-    - **frequent hint abuse**  [link]
+    - **frequent hint abuse**  
 		- Description:
                 - Free parameters: "frequency" threshold
 		- Outputs: boolean
-    - **a cognitive gaming-the-system detector**  [link]
+    - **a cognitive gaming-the-system detector**  
 		- Description:
 		- Outputs: boolean
 
@@ -98,11 +98,11 @@ In general detector output is a comma-delimited string, where the first item is 
     - ...
         - Outputs: boolean
 - **Potential detector components:**
-    - **Higher (average skill mastery) than 'most of' the class**  [link]
+    - **Higher (average skill mastery) than 'most of' the class** 
 		- Description:
                 - Free parameters: what percentile defines "higher... than 'most of'"
 		- Outputs: boolean
-    - **Greater # of skills mastered than 'most of' the class**  [link]
+    - **Greater # of skills mastered than 'most of' the class** 
 		- Description:
                 - Free parameters: what percentile defines "higher... than 'most of'"
 		- Outputs: boolean
@@ -115,7 +115,7 @@ ______________________________________________
     - Assess areas of difficulty to provide more targeted help
     - Help student directly
 - **Operationalization**
-    - **IsRaisingHand**  [link]
+    - **IsRaisingHand** 
          - Description: returns T if a student is raising their invisible hand, returns F otherwise
          - Outputs: boolean
 
