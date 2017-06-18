@@ -21,7 +21,7 @@ In general detector output is a comma-delimited string, where the first item is 
     - Pair student with a 'peer expert' who is expected to be doing well in the student's area of struggle
     - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
 - **Potential operationalizations (composite detectors):**
-    - **critical-struggle** [link] := (wheel-spinning) **or** (frustrated) **or** (many-incorrects-on-current-problem)
+    - [**critical-struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/critical_struggle.js) := (wheel-spinning) **or** (frustrated) **or** (many-incorrects-on-current-problem)
         - Outputs: boolean, elapsed time
 - **Potential detector components:**
     - **Wheel-spinning detectors**
@@ -47,7 +47,7 @@ In general detector output is a comma-delimited string, where the first item is 
     - Pair student with a 'peer expert' who is expected to be doing well in the student's area of struggle
     - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
 - **Potential operationalizations (composite detectors):**
-    - ...
+    - [**struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/struggle.js) := ...
         - Outputs: boolean, elapsed time
 - **Potential detector components:**
     - **High recent error rate (sliding window)** 
@@ -65,7 +65,7 @@ In general detector output is a comma-delimited string, where the first item is 
     - if student seems to be idle due to reaching an impasse, help student overcome the struggle that led to idleness
     - if student is idle because of personal problems, offer emotional support and potentially excuse student from class activities for the day
 - **Operationalization:**
-    - **idleness**  [link]
+    - [**idleness**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/idle.js)
 		- Description:
                 - Free parameters: threshold for initially showing "idleness" alert 
                     - 25s?
@@ -78,7 +78,7 @@ In general detector output is a comma-delimited string, where the first item is 
     - tell student to stop misusing the system
     - if "misuse" arises from lack of interface knowledge (e.g., unaware of proper input format or the existence of a 'hint' button), help the student learn how to use the system properly
 - **Potential operationalizations:**
-    - System misuse := (frequent hint abuse) or (gaming-the-system)
+    - [**System misuse**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/system_misuse.js) := (frequent hint abuse) or (gaming-the-system)
         - Outputs: boolean
 - **Potential detector components:**
     - **frequent hint abuse**  
@@ -95,7 +95,7 @@ In general detector output is a comma-delimited string, where the first item is 
     - judge whether student is 'advanced' and should be moved to more challenging material than this ITS
     - judge whether the student might be 'cheating', and take action accordingly
 - **Potential operationalizations (composite detectors or aggregators):**
-    - ...
+    - [**student_doing_well**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/student_doing_well.js) := ...
         - Outputs: boolean
 - **Potential detector components:**
     - **Higher (average skill mastery) than 'most of' the class** 
@@ -115,7 +115,7 @@ ______________________________________________
     - Assess areas of difficulty to provide more targeted help
     - Help student directly
 - **Operationalization**
-    - **IsRaisingHand** 
+    - [**IsRaisingHand**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/invisible_hand_raise.js) 
          - Description: returns T if a student is raising their invisible hand, returns F otherwise
          - Outputs: boolean
 
