@@ -21,7 +21,7 @@ In general detector output is a comma-delimited string, where the first item is 
     - Pair student with a 'peer expert' who is expected to be doing well in the student's area of struggle
     - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
 - **Potential operationalizations (composite detectors):**
-    - [**critical-struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/critical_struggle.js) := (wheel-spinning) **or** (frustrated) **or** (many-incorrects-on-current-problem)
+    - [**critical-struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/critical_struggle.js) := (wheel-spinning) **or** (frustrated-for-a-while) **or** (many-incorrects-on-current-problem) **or** (confused-for-a-while)
         - Outputs: boolean, elapsed time
 - **Potential detector components:**
     - **Wheel-spinning detectors**
