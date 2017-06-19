@@ -22,23 +22,37 @@ In general detector output is a comma-delimited string, where the first item is 
     - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
 - **Potential operationalizations (composite detectors):**
     - [**critical-struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/critical_struggle.js) := (wheel-spinning) **or** (frustrated-for-a-while) **or** (many-incorrects-on-current-problem) **or** (confused-for-a-while)
-        - Outputs: boolean, elapsed time
+
+            - Outputs: boolean, elapsed time
+
 - **Potential detector components:**
     - **Wheel-spinning detectors**
         - **Wheel-spinning detector (simple)** 
-             - Description:
-             - Outputs: boolean
+
+                - Description:
+                - Outputs: boolean
+
         - **Wheel-spinning detector (predictive stability)** 
-            - Description:
-            - Outputs: boolean
+
+                - Description:
+                - Outputs: boolean
+
     - **'Many' incorrects on current problem** 
-         - Description:
-         - Free parameters: alert threshold for # incorrect attempts on current problem
-         - Outputs: boolean
+
+                - Free parameters: alert threshold for # incorrect attempts on current problem
+                - Outputs: boolean
+
     - **Frustration detectors**
         - **Frustration detector** 
-             - Description:
-             - Outputs: boolean
+
+                - Description:
+                - Outputs: boolean
+
+    - **Confusion detectors**
+        - **Frustration detector** 
+
+                - Description:
+                - Outputs: boolean
 
 ### ( ❔ ) Struggle (but not frustrated and not identifiably 'unproductive' struggle)
 -  **Examples of teachers' imagined response actions:**
@@ -48,16 +62,19 @@ In general detector output is a comma-delimited string, where the first item is 
     - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
 - **Potential operationalizations (composite detectors):**
     - [**struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/struggle.js) := ...
+
         - Outputs: boolean, elapsed time
+
 - **Potential detector components:**
     - **High recent error rate (sliding window)** 
-	    - Description:
-            - Free parameters: sliding window size
-            - Outputs: boolean, "lots of errors"
+
+                - Free parameters: sliding window size
+                - Outputs: boolean, "lots of errors"
+
     - **Spending an 'unusually long time' on the same problem**  
-	    - Description:
-            - Free parameters: what constitutes an 'unusually long time'?
-	    - Outputs: boolean, elapsed time
+
+                - Free parameters: what constitutes an 'unusually long time'?
+                - Outputs: boolean, elapsed time
 
 ### ( 💤 ) Idle 
 -  **Examples of teachers' imagined response actions:** teacher can attempt to diagnose cause of idleness and take action accordingly - e.g., 
@@ -66,11 +83,9 @@ In general detector output is a comma-delimited string, where the first item is 
     - if student is idle because of personal problems, offer emotional support and potentially excuse student from class activities for the day
 - **Operationalization:**
     - [**idleness**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/idle.js)
-		- Description:
+
                 - Free parameters: threshold for initially showing "idleness" alert 
-                    - 25s?
-		- Outputs: boolean, elapsed time 
-                    - where time-elapsed might take on the values: ("> 25 s", "> 45 s", "> 1 min", "> 2 min", "> 5 min")
+                - Outputs: boolean, elapsed time [where time-elapsed might take on the values: ("> 25 s", "> 45 s", "> 1 min", "> 2 min", "> 5 min")]
 
 
 ### ( ⚠️ )  System "misuse" (formerly: "gaming", "hint misuse", and/or "careless error-making")
@@ -79,15 +94,19 @@ In general detector output is a comma-delimited string, where the first item is 
     - if "misuse" arises from lack of interface knowledge (e.g., unaware of proper input format or the existence of a 'hint' button), help the student learn how to use the system properly
 - **Potential operationalizations:**
     - [**System misuse**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/system_misuse.js) := (frequent hint abuse) or (gaming-the-system)
-        - Outputs: boolean
+                - Outputs: boolean
 - **Potential detector components:**
+
     - **frequent hint abuse**  
-		- Description:
+
+                - Description:
                 - Free parameters: "frequency" threshold
-		- Outputs: boolean
+                - Outputs: boolean
+
     - **a cognitive gaming-the-system detector**  
-		- Description:
-		- Outputs: boolean
+
+                - Description:
+                - Outputs: boolean
 
 ### ( 😃 )  Student is doing very well! 
 -  **Examples of teachers' imagined response actions:** 
@@ -96,14 +115,19 @@ In general detector output is a comma-delimited string, where the first item is 
     - judge whether the student might be 'cheating', and take action accordingly
 - **Potential operationalizations (composite detectors or aggregators):**
     - [**moving_average**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/student_doing_well.js) := proportion of correct attempts within the most recent K attempts is greater than or equal to N
+
                 - Free parameters: size of recent attempt window K, threshold on proportion of correct attempts N in recent window of size K
                 - Outputs: boolean
+
     - **Higher (average skill mastery) than 'most of' the class** 
-                - Free parameters: what percentile defines "higher... than 'most of'"
-		- Outputs: boolean
+
+                - Free parameters: what percentile defines "higher... than 'most of'"    
+                - Outputs: boolean
+
     - **Greater # of skills mastered than 'most of' the class** 
+
                 - Free parameters: what percentile defines "higher... than 'most of'"
-		- Outputs: boolean
+                - Outputs: boolean
 
 ______________________________________________
 ## Teacher-requested communication channels
@@ -114,8 +138,9 @@ ______________________________________________
     - Help student directly
 - **Operationalization**
     - [**IsRaisingHand**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/invisible_hand_raise.js) 
-         - Description: returns T if a student is raising their invisible hand, returns F otherwise
-         - Outputs: boolean
+
+            - Description: returns T if a student is raising their invisible hand, returns F otherwise
+            - Outputs: boolean
 
 ______________________________________________
 ## Teacher-requested displays
