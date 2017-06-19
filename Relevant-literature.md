@@ -1,0 +1,3 @@
+[Empirical analysis of mastery detection approaches](http://www.fi.muni.cz/~xpelanek/publications/mastery-detection.pdf)
+
+...
