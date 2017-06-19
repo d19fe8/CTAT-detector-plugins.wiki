@@ -95,7 +95,7 @@ In general detector output is a comma-delimited string, where the first item is 
     - judge whether student is 'advanced' and should be moved to more challenging material than this ITS
     - judge whether the student might be 'cheating', and take action accordingly
 - **Potential operationalizations (composite detectors or aggregators):**
-    - [**moving_average**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/student_doing_well.js) := ...
+    - [**moving_average**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/student_doing_well.js) := proportion of correct attempts within the most recent K attempts is greater than or equal to N
                 - Free parameters: size of recent attempt window K, threshold on proportion of correct attempts N in recent window of size K
                 - Outputs: boolean
     - **Higher (average skill mastery) than 'most of' the class** 
