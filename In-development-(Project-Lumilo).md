@@ -22,8 +22,8 @@ In general detector output is a comma-delimited string, where the first item is 
     - Pair student with a 'peer expert' who is expected to be doing well in the student's area of struggle
     - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
 - **Potential operationalizations (composite detectors):**
-    - [**critical-struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/Critical_Struggle) := (wheel-spinning)
-    - **critical-struggle** := (wheel-spinning) **or** (frustrated-for-a-while [warning: system-specific, student-population-specific]) **or** (confused-for-a-while [warning: system-specific, student-population-specific])
+    - [**critical-struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/Critical_Struggle) := (wheel-spinning [on any skill])
+    - **critical-struggle** := (wheel-spinning [on any skill]) **or** (frustrated-for-a-while [warning: system-specific, student-population-specific]) **or** (confused-for-a-while [warning: system-specific, student-population-specific])
 
             - Outputs: boolean, elapsed time
 
@@ -64,14 +64,19 @@ In general detector output is a comma-delimited string, where the first item is 
     - Pair student with a 'peer expert' who is expected to be doing well in the student's area of struggle
     - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
 - **Potential operationalizations (composite detectors):**
-    - [**struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/Struggle) := ('high' recent error rate) or (help model: 'ask teacher for help' condition)
+    - [**struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/Struggle) := ('high' recent error rate) or ('high' number of errors on current problem) or (help model: 'ask teacher for help' condition)
 
         - Outputs: boolean, elapsed time, boolean <hint avoidance>
 
 - **Potential detector components:**
     - **High recent error rate (sliding window)** 
 
-                - Free parameters: sliding window size
+                - Free parameters: sliding window size, threshold to define a 'high' error rate
+                - Outputs: boolean, "lots of errors"
+
+    - **High number of errors on current problem** 
+
+                - Free parameters: threshold to define a 'high' number of errors on a given problem
                 - Outputs: boolean, "lots of errors"
 
     - **Help Model: hint avoidance**
