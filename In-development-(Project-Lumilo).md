@@ -16,6 +16,7 @@ In general detector output is a comma-delimited string, where the first item is 
 
 ### ( ❓ ) "Critical" struggle ('unproductive struggle' and/or frustrated student)
 - **Examples of teachers' imagined response actions:**
+    - Prioritize helping this student above others
     - Assess areas of difficulty to provide more targeted help
     - Help student directly
     - Pair student with a 'peer expert' who is expected to be doing well in the student's area of struggle
@@ -32,14 +33,14 @@ In general detector output is a comma-delimited string, where the first item is 
                 - Description:
                 - Outputs: boolean
 
-        - **Wheel-spinning detector (predictive stability)** 
+        - **Predictive wheel-spinning detector (Gong & Beck, 2015)** 
 
                 - Description:
                 - Outputs: boolean
 
-    - **'Many' incorrects on current problem** 
+        - **Wheel-spinning detector (predictive stability)** 
 
-                - Free parameters: alert threshold for # incorrect attempts on current problem
+                - Description:
                 - Outputs: boolean
 
     - **Frustration detectors**
@@ -56,12 +57,13 @@ In general detector output is a comma-delimited string, where the first item is 
 
 ### ( ❔ ) Struggle (but not frustrated and not identifiably 'unproductive' struggle)
 -  **Examples of teachers' imagined response actions:**
-    - Quick drill-down: assess whether student might benefit from teacher or peer's help (rather than being left to overcome struggle alone); assess areas of difficulty to provide more targeted help
+    - If student has not been in this state for a 'long enough time', infer that this may be beneficial struggle --> perhaps leave student alone.
+    - Possibly perform a quick drill-down: assess whether student might benefit from teacher or peer's help (rather than being left to overcome struggle alone); assess areas of difficulty to provide more targeted help
     - Help student directly
     - Pair student with a 'peer expert' who is expected to be doing well in the student's area of struggle
     - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
 - **Potential operationalizations (composite detectors):**
-    - [**struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/struggle.js) := ...
+    - [**struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/struggle.js) := ('high' recent error rate) or ('many' incorrects on current problem)
 
         - Outputs: boolean, elapsed time
 
@@ -71,10 +73,10 @@ In general detector output is a comma-delimited string, where the first item is 
                 - Free parameters: sliding window size
                 - Outputs: boolean, "lots of errors"
 
-    - **Spending an 'unusually long time' on the same problem**  
+    - **'Many' incorrects on current problem** 
 
-                - Free parameters: what constitutes an 'unusually long time'?
-                - Outputs: boolean, elapsed time
+                - Free parameters: alert threshold for # incorrect attempts on current problem
+                - Outputs: boolean
 
 ### ( 💤 ) Idle 
 -  **Examples of teachers' imagined response actions:** teacher can attempt to diagnose cause of idleness and take action accordingly - e.g., 
