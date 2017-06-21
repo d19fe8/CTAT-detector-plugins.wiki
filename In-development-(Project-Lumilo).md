@@ -22,7 +22,7 @@ In general detector output is a comma-delimited string, where the first item is 
     - Pair student with a 'peer expert' who is expected to be doing well in the student's area of struggle
     - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
 - **Potential operationalizations (composite detectors):**
-    - [**critical-struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/Critical_Struggle/critical_struggle.js) := (wheel-spinning)
+    - [**critical-struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/Critical_Struggle) := (wheel-spinning)
     - **critical-struggle** := (wheel-spinning) **or** (frustrated-for-a-while [warning: system-specific, student-population-specific]) **or** (confused-for-a-while [warning: system-specific, student-population-specific])
 
             - Outputs: boolean, elapsed time
@@ -64,7 +64,7 @@ In general detector output is a comma-delimited string, where the first item is 
     - Pair student with a 'peer expert' who is expected to be doing well in the student's area of struggle
     - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
 - **Potential operationalizations (composite detectors):**
-    - [**struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/struggle.js) := ('high' recent error rate) or (help model: 'ask teacher for help' condition)
+    - [**struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/Struggle) := ('high' recent error rate) or (help model: 'ask teacher for help' condition)
 
         - Outputs: boolean, elapsed time, boolean <hint avoidance>
 
@@ -82,7 +82,7 @@ In general detector output is a comma-delimited string, where the first item is 
     - if student seems to be idle due to reaching an impasse, help student overcome the struggle that led to idleness
     - if student is idle because of personal problems, offer emotional support and potentially excuse student from class activities for the day
 - **Operationalization:**
-    - [**idleness**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/idle.js)
+    - [**idleness**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/Idle)
 
                 - Free parameters: threshold for initially showing "idleness" alert 
                 - Outputs: boolean, elapsed time [where time-elapsed might take on the values: ("> 25 s", "> 45 s", "> 1 min", "> 2 min", "> 5 min")]
@@ -93,7 +93,7 @@ In general detector output is a comma-delimited string, where the first item is 
     - tell student to stop misusing the system
     - if "misuse" arises from lack of interface knowledge (e.g., unaware of proper input format or the existence of a 'hint' button), help the student learn how to use the system properly
 - **Potential operationalizations:**
-    - [**System misuse**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/system_misuse.js) := (frequent hint abuse) or (frequent gaming-the-system)
+    - [**System misuse**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/System_Misuse) := (frequent hint abuse) or (frequent gaming-the-system)
                 - Outputs: boolean
 - **Potential detector components:**
 
@@ -114,7 +114,7 @@ In general detector output is a comma-delimited string, where the first item is 
     - judge whether student is 'advanced' and should be moved to more challenging material than this ITS
     - judge whether the student might be 'cheating', and take action accordingly
 - **Potential operationalizations (composite detectors or aggregators):**
-    - [**moving_average**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/student_doing_well.js) := proportion of correct attempts within the most recent K attempts is greater than or equal to N
+    - [**moving_average**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/Student_Doing_Well) := proportion of correct attempts within the most recent K attempts is greater than or equal to N
 
                 - Free parameters: size of recent attempt window K, threshold on proportion of correct attempts N in recent window of size K
                 - Outputs: boolean
@@ -137,7 +137,7 @@ ______________________________________________
     - Assess areas of difficulty to provide more targeted help
     - Help student directly
 - **Operationalization**
-    - [**IsRaisingHand**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/invisible_hand_raise.js) 
+    - [**IsRaisingHand**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/Invisible_Hand_Raise) 
 
             - Description: returns T if a student is raising their invisible hand, returns F otherwise
             - Outputs: boolean
