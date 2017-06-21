@@ -22,7 +22,7 @@ In general detector output is a comma-delimited string, where the first item is 
     - Pair student with a 'peer expert' who is expected to be doing well in the student's area of struggle
     - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
 - **Potential operationalizations (composite detectors):**
-    - [**critical-struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/critical_struggle.js) := (wheel-spinning) **or** (frustrated-for-a-while) **or** (many-incorrects-on-current-problem) **or** (confused-for-a-while)
+    - [**critical-struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/critical_struggle.js) := (wheel-spinning) **or** (frustrated-for-a-while) **or** (confused-for-a-while)
 
             - Outputs: boolean, elapsed time
 
@@ -63,9 +63,9 @@ In general detector output is a comma-delimited string, where the first item is 
     - Pair student with a 'peer expert' who is expected to be doing well in the student's area of struggle
     - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
 - **Potential operationalizations (composite detectors):**
-    - [**struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/struggle.js) := ('high' recent error rate) or ('many' incorrects on current problem)
+    - [**struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/struggle.js) := ('high' recent error rate) or ('many' incorrects on current problem) or (help model: 'ask teacher for help' condition)
 
-        - Outputs: boolean, elapsed time
+        - Outputs: boolean, elapsed time, boolean <hint avoidance>
 
 - **Potential detector components:**
     - **High recent error rate (sliding window)** 
@@ -77,6 +77,8 @@ In general detector output is a comma-delimited string, where the first item is 
 
                 - Free parameters: alert threshold for # incorrect attempts on current problem
                 - Outputs: boolean
+
+    - **Hint avoidance**
 
 ### ( 💤 ) Idle 
 -  **Examples of teachers' imagined response actions:** teacher can attempt to diagnose cause of idleness and take action accordingly - e.g., 
