@@ -22,13 +22,14 @@ In general detector output is a comma-delimited string, where the first item is 
     - Pair student with a 'peer expert' who is expected to be doing well in the student's area of struggle
     - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
 - **Potential operationalizations (composite detectors):**
-    - [**critical-struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/critical_struggle.js) := (wheel-spinning) **or** (frustrated-for-a-while) **or** (confused-for-a-while)
+    - [**critical-struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/Critical_Struggle/critical_struggle.js) := (wheel-spinning)
+    - **critical-struggle** := (wheel-spinning) **or** (frustrated-for-a-while [warning: system-specific, student-population-specific]) **or** (confused-for-a-while [warning: system-specific, student-population-specific])
 
             - Outputs: boolean, elapsed time
 
 - **Potential detector components:**
     - **Wheel-spinning detectors**
-        - **Wheel-spinning detector (simple)** 
+        - **Wheel-spinning detector (simple - Beck and Gong, 2013)** 
 
                 - Description:
                 - Outputs: boolean
@@ -38,7 +39,7 @@ In general detector output is a comma-delimited string, where the first item is 
                 - Description:
                 - Outputs: boolean
 
-        - **Wheel-spinning detector (predictive stability)** 
+        - **Predictive stability (Kaser, Klinger, & Gross, 2016)** 
 
                 - Description:
                 - Outputs: boolean
@@ -63,7 +64,7 @@ In general detector output is a comma-delimited string, where the first item is 
     - Pair student with a 'peer expert' who is expected to be doing well in the student's area of struggle
     - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
 - **Potential operationalizations (composite detectors):**
-    - [**struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/struggle.js) := ('high' recent error rate) or ('many' incorrects on current problem) or (help model: 'ask teacher for help' condition)
+    - [**struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/struggle.js) := ('high' recent error rate) or (help model: 'ask teacher for help' condition)
 
         - Outputs: boolean, elapsed time, boolean <hint avoidance>
 
@@ -73,12 +74,7 @@ In general detector output is a comma-delimited string, where the first item is 
                 - Free parameters: sliding window size
                 - Outputs: boolean, "lots of errors"
 
-    - **'Many' incorrects on current problem** 
-
-                - Free parameters: alert threshold for # incorrect attempts on current problem
-                - Outputs: boolean
-
-    - **Hint avoidance**
+    - **Help Model: hint avoidance**
 
 ### ( 💤 ) Idle 
 -  **Examples of teachers' imagined response actions:** teacher can attempt to diagnose cause of idleness and take action accordingly - e.g., 
@@ -97,7 +93,7 @@ In general detector output is a comma-delimited string, where the first item is 
     - tell student to stop misusing the system
     - if "misuse" arises from lack of interface knowledge (e.g., unaware of proper input format or the existence of a 'hint' button), help the student learn how to use the system properly
 - **Potential operationalizations:**
-    - [**System misuse**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/system_misuse.js) := (frequent hint abuse) or (gaming-the-system)
+    - [**System misuse**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/system_misuse.js) := (frequent hint abuse) or (frequent gaming-the-system)
                 - Outputs: boolean
 - **Potential detector components:**
 
