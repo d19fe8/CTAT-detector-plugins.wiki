@@ -142,7 +142,7 @@ ______________________________________________
     - Assess areas of difficulty to provide more targeted help
     - Help student directly
 - **Operationalization**
-    - [**IsRaisingHand**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/Invisible_Hand_Raise) 
+    - [**IsRaisingHand**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/Invisible_Hand_Raise) 
 
             - Description: returns T if a student is raising their invisible hand, returns F otherwise
             - Outputs: boolean
