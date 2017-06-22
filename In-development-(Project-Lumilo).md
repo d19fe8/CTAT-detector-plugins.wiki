@@ -79,7 +79,18 @@ In general detector output is a comma-delimited string, where the first item is 
                 - Free parameters: threshold to define a 'high' number of errors on a given problem
                 - Outputs: boolean, "lots of errors"
 
-    - **Help Model: hint avoidance**
+    - **Help model has recently suggested: 'ask teacher for help'**
+
+                - Description: [Uses Help Model (Aleven et al., 2006; 2015)]
+                - Free parameters: "recency" threshold (e.g,. once in the past 5 attempts)
+                - Outputs: boolean
+
+    - **(Elaboration) frequent hint avoidance**  
+
+                - Description: [Uses Help Model (Aleven et al., 2006; 2015)]
+                - Free parameters: "frequency" threshold
+                - Outputs: boolean
+
 
 ### ( 💤 ) Idle 
 -  **Examples of teachers' imagined response actions:** teacher can attempt to diagnose cause of idleness and take action accordingly - e.g., 
@@ -99,18 +110,32 @@ In general detector output is a comma-delimited string, where the first item is 
     - if "misuse" arises from lack of interface knowledge (e.g., unaware of proper input format or the existence of a 'hint' button), help the student learn how to use the system properly
 - **Potential operationalizations:**
     - [**System misuse**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/System_Misuse) := (frequent hint abuse) or (frequent gaming-the-system)
+    - [**System misuse**] := (frequent hint abuse) or (frequent gaming-the-system) or (frequent carelessness)
                 - Outputs: boolean
 - **Potential detector components:**
 
     - **frequent hint abuse**  
 
-                - Description:
+                - Description: [Uses Help Model (Aleven et al., 2006; 2015)]
                 - Free parameters: "frequency" threshold
                 - Outputs: boolean
 
-    - **a cognitive gaming-the-system detector**  
+    - **frequent gaming-the-system**  
 
-                - Description:
+                - Cognitive gaming detector
+                    - Description: [Uses Cognitive Gaming Detector (Baker et al., 2008)]
+                    - Free parameters: "frequency" threshold
+                    - Outputs: boolean
+
+                - Luc's gaming detector
+                    - Description: [Uses Luc's Gaming Detector (Paquette et al., 2015)]
+                    - Free parameters: "frequency" threshold
+                    - Outputs: boolean
+
+        - **frequent carelessness**  
+
+                - Description: [Uses carelessness detector (San Pedro et al., 2011)]
+                - Free parameters: "frequency" threshold
                 - Outputs: boolean
 
 ### ( 😃 )  Student is doing very well! 
