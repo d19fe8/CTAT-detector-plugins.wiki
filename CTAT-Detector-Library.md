@@ -1,6 +1,6 @@
 ## Most stable detectors
 
-In general, detectors in this repository are currently still under development! Detectors that are currently most stable are:
+Most detectors in this repository are currently still under development! However, the detectors that are currently most stable are:
 
 - **current-step error count**
 	- Description: keeps a running count of attempts on each step in an interface
@@ -11,6 +11,8 @@ In general, detectors in this repository are currently still under development! 
 	- Outputs: custom message after each specified time-interval (e.g., "idle for more than 30 seconds", "idle for more than 1 minute", "idle for more than 2 minutes")
 
 ## Other detectors
+
+...
 
 ## Detector wishlist
 
