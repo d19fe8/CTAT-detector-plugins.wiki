@@ -1,7 +1,5 @@
 **[Getting Started](https://github.com/d19fe8/CTAT-detector-plugins/wiki/Getting-Started)**
 
-**[link1]()**
+**[CTAT Detector Library](https://github.com/d19fe8/CTAT-detector-plugins/wiki/CTAT-Detector-Library)**
 
-**[link1]()**
-
-**[link1]()**
+**[Project pages](https://github.com/d19fe8/CTAT-detector-plugins/wiki/Project-Pages)**
