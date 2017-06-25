@@ -22,8 +22,8 @@ In general detector output is a comma-delimited string, where the first item is 
     - Pair student with a 'peer expert' who is expected to be doing well in the student's area of struggle
     - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
 - **Potential operationalizations (composite detectors):**
-    - [**critical-struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/Critical_Struggle) := (wheel-spinning [on any skill])
-    - **critical-struggle** := (wheel-spinning [on any skill]) **or** (frustrated-for-a-while [warning: system-specific, student-population-specific]) **or** (confused-for-a-while [warning: system-specific, student-population-specific])
+    - [**critical-struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/Critical_Struggle) := (wheel-spinning [on any skill]) **or** (help model: 'ask teacher for help' condition)
+    - **critical-struggle** := (wheel-spinning [on any skill]) **or** (help model: 'ask teacher for help' condition) **or (frustrated-for-a-while [warning: system-specific, student-population-specific]) **or** (confused-for-a-while [warning: system-specific, student-population-specific])
 
             - Outputs: boolean, elapsed time
 
@@ -64,6 +64,7 @@ In general detector output is a comma-delimited string, where the first item is 
     - Pair student with a 'peer expert' who is expected to be doing well in the student's area of struggle
     - Pull student aside for a teacher-facilitated activity with one or more peers who are struggling in the same or similar areas
 - **Potential operationalizations (composite detectors):**
+    - [**struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/Struggle) := ('high' recent error rate) or ('high' number of errors on current problem)
     - [**struggle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Lumilo/Struggle) := ('high' recent error rate) or ('high' number of errors on current problem) or (help model: 'ask teacher for help' condition)
 
         - Outputs: boolean, elapsed time, boolean <hint avoidance>
