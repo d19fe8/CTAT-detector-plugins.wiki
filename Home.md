@@ -8,11 +8,3 @@ ___
 ## Upcoming features
 
 - **Integrated detector development and testing tools**
-
-## Recently added features
-
-- **A cure for detector amnesia: Working initialization of detectors from TutorShop**
-
-- **AggHouse: aggregator API**
-
-- **Detector update tutor state --> enable inner loop adaptivity based on detectors** (already implemented, but currently disabled)
