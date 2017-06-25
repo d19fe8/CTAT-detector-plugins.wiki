@@ -9,3 +9,33 @@ In general, detectors in this repository are currently still under development! 
 - **stagnation**
 	- Description: outputs alerts in response to fixed, user-specified thresholds on student idle time
 	- Outputs: custom message after each specified time-interval (e.g., "idle for more than 30 seconds", "idle for more than 1 minute", "idle for more than 2 minutes")
+
+## Other detectors
+
+## Detector wishlist
+
+Take a shot at creating one of the detectors below, for a chance to see it put into some running tutoring systems and dashboards! :)
+	
+- at least one variant of BKT and at least one BKT-driven detector
+	- predictive stability
+		- Description:
+		- Outputs:
+	- possibly: BKT + contextual guess and slip --> Arroyo et al., carelessness detector
+		- Description:
+		- Outputs:
+
+- **Simple wheel-spinning detectors**
+	- ...
+		- Description:
+		- Outputs:
+	- ...
+
+- **a cognitive gaming detector**
+	- ...
+		- Description:
+		- Outputs:
+  
+- at least one detector of a student's **affective state**: 
+	- (boredom detector tends to have higher accuracy than other affect detectors)
+		- Description:
+		- Outputs:
