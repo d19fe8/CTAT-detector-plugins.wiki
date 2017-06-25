@@ -248,3 +248,5 @@ ______________________________________________
 [Documentation](https://github.com/d19fe8/CTAT-detector-plugins/tree/master/HTML/Assets/Detectors/help_models)
 
 ______________________________________________
+
+[**Relevant literature**](https://github.com/d19fe8/CTAT-detector-plugins/wiki/Relevant-literature)
