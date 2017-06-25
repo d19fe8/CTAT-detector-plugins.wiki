@@ -6,6 +6,3 @@ ___
 **Then, try enhancing your tutor with automated behavior detectors, using [this 'Getting Started' guide](https://github.com/d19fe8/CTAT-detector-plugins/wiki/Getting-Started)**
 
 ___
-## Upcoming features
-
-- **Integrated detector development and testing tools**
