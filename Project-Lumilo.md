@@ -190,7 +190,7 @@ ______________________________________________
 	    - Output [example]: " 3x + 3 = _____    ,    3x + 3 = 24 , 3x + 3 = 24 \n 3x = _____   ,   3x + 3 = 24 \n 3x = 24 -3   ,   3x + 3 = 24 \n 3x = 24 -3 \n 3x = _____   ,   3x + 3 = 24 \n 3x = 24 -3 \n 3x = 21   ,   3x + 3 = 24 \n 3x = 24 -3 \n 3x = 21 \n 3x [- 3]"
     - **Time-elapsed on current problem**  [link]
 	    - Description:
-	    - Outputs: "> <x> min", where <x> starts at 0 and updates every minute 
+	    - Outputs: "> \<x> min", where \<x> starts at 0 and updates every minute 
 
 ### Student-level 'areas of struggle'
 -  **Examples of teachers' imagined response actions:**
