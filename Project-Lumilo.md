@@ -184,12 +184,13 @@ ______________________________________________
     - ...
     - ...
 - **Potential detector components:**
-    - **__________________**  [link]
+    - **History on current problem**  [link]
 	    - Description:
-	    - Outputs:
-    - **__________________**  [link]
+            - Output: "<solution state at first attempt>, <solution state at second attempt>, ..., <solution state at most recent attempt>", where commas are used to separate solutions states, and newline characters are used to indicate new lines in the student's interface
+	    - Output [example]: " 3x + 3 = _____    ,    3x + 3 = 24 , 3x + 3 = 24 \n 3x = _____   ,   3x + 3 = 24 \n 3x = 24 -3   ,   3x + 3 = 24 \n 3x = 24 -3 \n 3x = _____   ,   3x + 3 = 24 \n 3x = 24 -3 \n 3x = 21   ,   3x + 3 = 24 \n 3x = 24 -3 \n 3x = 21 \n 3x [- 3]"
+    - **Time-elapsed on current problem**  [link]
 	    - Description:
-	    - Outputs:
+	    - Outputs: "> <x> min", where <x> starts at 0 and updates every minute 
 
 ### Student-level 'areas of struggle'
 -  **Examples of teachers' imagined response actions:**
@@ -199,27 +200,20 @@ ______________________________________________
     - ...
     - ...
 - **Potential detector components:**
-    - **__________________**  [link]
+    - **BKT_skill_and_error_tracker**  [link]
 	    - Description:
-	    - Outputs:
-    - **__________________**  [link]
-	    - Description:
-	    - Outputs:
+	    - Outputs: "<skill_1__name>, <skill_1__attempt_count>, <skill_1__error_history>; ... ; "<skill_N__name>, <skill_N__attempt_count>, <skill_N__error_history> ", where the skill_i__error_histories each contain errors sanitized of any special delimiter characters, and are in the following format: "<skill_1__error_value_1> @ .... @ <skill_1__error_value_5>", and each skill_i__error_value_j value has the following format: "<raw error> ~ <timestamp>", where a raw error might be, for example: "2x + 3x = 10 \n [5 + x] = 10"
+
+______________________________________________
+
 
 ### Class-level 'low mastery, high practice'
 -  **Examples of teachers' imagined response actions:**
     - ...
     - ...
-- **Potential display update policies:**
-    - ...
-    - ...
-- **Potential detector components:**
-    - **__________________**  [link]
-	    - Description:
-	    - Outputs:
-    - **__________________**  [link]
-	    - Description:
-	    - Outputs:
+- **Notes:**
+    - this computation happens in the Unity app: every time a new message is received from  **BKT_skill_and_error_tracker** for a particular student, the percentage of the [active] class (i.e., the total number of students the app knows about) that has practiced a skill at least once, and the percentage of the [active] class that has mastered a skill, are both updated (this info is stored in a local representation in the Unity app)
+______________________________________________
 
 ### Class-level 'common errors'
 -  **Examples of teachers' imagined response actions:**
