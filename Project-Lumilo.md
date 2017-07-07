@@ -186,7 +186,7 @@ ______________________________________________
 - **Potential detector components:**
     - **History on current problem**  [link]
 	    - Description:
-            - Output: "<solution state at first attempt>, <solution state at second attempt>, ..., <solution state at most recent attempt>", where commas are used to separate solutions states, and newline characters are used to indicate new lines in the student's interface
+            - Output: "\<solution state at first attempt>, \<solution state at second attempt>, ..., \<solution state at most recent attempt>", where commas are used to separate solutions states, and newline characters are used to indicate new lines in the student's interface
 	    - Output [example]: " 3x + 3 = _____    ,    3x + 3 = 24 , 3x + 3 = 24 \n 3x = _____   ,   3x + 3 = 24 \n 3x = 24 -3   ,   3x + 3 = 24 \n 3x = 24 -3 \n 3x = _____   ,   3x + 3 = 24 \n 3x = 24 -3 \n 3x = 21   ,   3x + 3 = 24 \n 3x = 24 -3 \n 3x = 21 \n 3x [- 3]"
     - **Time-elapsed on current problem**  [link]
 	    - Description:
@@ -202,7 +202,7 @@ ______________________________________________
 - **Potential detector components:**
     - **BKT_skill_and_error_tracker**  [link]
 	    - Description:
-	    - Outputs: "<skill_1__name>, <skill_1__attempt_count>, <skill_1__error_history>; ... ; "<skill_N__name>, <skill_N__attempt_count>, <skill_N__error_history> ", where the skill_i__error_histories each contain errors sanitized of any special delimiter characters, and are in the following format: "<skill_1__error_value_1> @ .... @ <skill_1__error_value_5>", and each skill_i__error_value_j value has the following format: "<raw error> ~ <timestamp>", where a raw error might be, for example: "2x + 3x = 10 \n [5 + x] = 10"
+	    - Outputs: "<skill_1__name>, <skill_1__attempt_count>, <skill_1__error_history>; ... ; "<skill_N__name>, <skill_N__attempt_count>, <skill_N__error_history> ", where the skill_i__error_histories each contain errors sanitized of any special delimiter characters, and are in the following format: "\<skill_1__error_value_1> @ .... @ \<skill_1__error_value_5>", and each skill_i__error_value_j value has the following format: "<raw error> ~ <timestamp>", where a raw error might be, for example: "2x + 3x = 10 \n [5 + x] = 10"
 
 ______________________________________________
 
