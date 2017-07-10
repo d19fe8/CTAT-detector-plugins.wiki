@@ -202,7 +202,7 @@ ______________________________________________
 - **Potential detector components:**
     - **BKT_skill_and_error_tracker**  [link]
 	    - Description:
-	    - Outputs: "<skill_1__name>, <skill_1__attempt_count>, <skill_1__error_history>; ... ; "<skill_N__name>, <skill_N__attempt_count>, <skill_N__error_history> ", where the skill_i__error_histories each contain errors sanitized of any special delimiter characters, and are in the following format: "\<skill_1__error_value_1> @ .... @ \<skill_1__error_value_5>", and each skill_i__error_value_j value has the following format: "<raw error> ~ <timestamp>", where a raw error might be, for example: "2x + 3x = 10 \n [5 + x] = 10"
+	    - Outputs: "<skill_1__name>, <skill_1__attempt_count>, <skill_1__error_history>, <skill_1__probability>; ... ; "<skill_N__name>, <skill_N__attempt_count>, <skill_N__error_history>, <skill_1__probability> ", where the skill_i__error_histories each contain errors sanitized of any special delimiter characters, and are in the following format: "\<skill_1__error_value_1> @ .... @ \<skill_1__error_value_5>", and each skill_i__error_value_j value has the following format: "<raw error> ~ <timestamp>", where a raw error might be, for example: "2x + 3x = 10 \n [5 + x] = 10"
 
 ______________________________________________
 
