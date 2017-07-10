@@ -2,4 +2,4 @@
 
 **...**
 
-**More to come!**
+**More to come! (If you would like to be added as a collaborator and add your project here, please get in touch)**
