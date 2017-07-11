@@ -1,7 +1,7 @@
 **Try enhancing your tutor with automated behavior detectors, using this guide:**  
 [\[link\]](https://docs.google.com/document/d/1V8bnpeos2qcsvboZxoif9BPXWLz_1Q3ZMKyaHMAi4A0/edit?usp=sharing)  
 
-**Note: the below properties of transaction messages are most likely to come in handy as you are authoring or modifying detectors.**
+**Note:** the below properties of transaction messages are most likely to come in handy as you are authoring or modifying detectors.
 
     - tool_data
         - selection (the tutor component the student was interacting with)
