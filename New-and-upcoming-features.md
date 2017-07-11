@@ -8,7 +8,6 @@
 
 - **Beta**
     - Support for **interfacing between CTAT+TutorShop Analytics and a broad range of hardware interfaces** for learning analytics systems (e.g., wearable and IoT classroom technologies)
-    - **Web-based tutor replay system** for testing analytics-enhanced tutors and learning analytics systems tied to tutoring systems
 
 
 - **Alpha**
@@ -17,3 +16,4 @@
             - **testing tutor adaptivity in live tutors** and/or **testing real-time learning analytics systems** tied to these tutors
         - post-hoc analysis
             - **annotating DataShop log data** to support educational data mining (see also: ["discovery with models"](http://www.upenn.edu/learninganalytics/ryanbaker/hershkovitzEtAlRevisedResubmitted010113.pdf)) and/or **testing after-class summary reports and dashboards**
+    - **Web-based tutor replay system** for testing analytics-enhanced tutors and learning analytics systems tied to tutoring systems
