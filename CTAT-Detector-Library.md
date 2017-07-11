@@ -1,5 +1,7 @@
 ## Example detectors 
 
+The detectors below can be found [here](https://github.com/d19fe8/CTAT-detector-plugins/tree/master/HTML/Assets/Detectors/Adaptivity).
+
 Note: more pre-existing detectors may be available upon request, so if you're interested in a particular detector that you do not find here, please ask!
 
 - **current-step error count**
