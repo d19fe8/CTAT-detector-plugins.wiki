@@ -1,3 +1,7 @@
+# Warning: this page is currently very outdated
+
+Updates coming soon
+
 # In-development detectors
 
 ## Conflict resolution (priority structure) across alerts 
