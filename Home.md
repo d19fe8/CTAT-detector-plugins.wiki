@@ -6,3 +6,6 @@ Check out the **[official Cognitive Tutor Authoring Tools (CTAT) wiki](https://g
 Then, try **enhancing your tutor with automated behavior detectors**, using this **['Getting Started' guide](https://github.com/d19fe8/CTAT-detector-plugins/wiki/Getting-Started)**
 
 ___
+
+![CT+A Architecture Overview](https://raw.githubusercontent.com/d19fe8/CTAT-detector-plugins/master/CTA_architecture_overview.png)
+High-level overview of the CT+A architecture.
