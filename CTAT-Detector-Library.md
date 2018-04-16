@@ -39,7 +39,7 @@ All detectors below can be found [here](https://github.com/d19fe8/CTAT-detector-
 **Detectors of unproductive persistence**
 
 - [**Wheel Spinning**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Adaptivity/critical_struggle.js)
-    - A sliding window variant on the wheel spinning detector proposed by Beck and Gong.
+    - **Description:** A sliding window variant on the wheel spinning detector proposed by Beck and Gong.
         - [Beck, J. E., & Gong, Y. (2013, July). Wheel-spinning: Students who fail to master a skill. In International Conference on Artificial Intelligence in Education (pp. 431-440). Springer, Berlin, Heidelberg](http://users.wpi.edu/~ygong/papers/Wheel-Spinning:%20%20Students%20Who%20Fail%20to%20Master%20a%20Skill%20-%20AIED%202013.pdf)
 
 - **Predictive Similarity**:
@@ -62,7 +62,9 @@ All detectors below can be found [here](https://github.com/d19fe8/CTAT-detector-
         - (e.g., if a student has tried 30 times on a particular interface element, the output will be "30")
 
 - [**Recent correctness rate (sliding window)**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Adaptivity/student_doing_well__moving_average.js)
-    - (https://www.fi.muni.cz/~xpelanek/publications/mastery-detection.pdf)
+    - **Description:**
+        - (https://www.fi.muni.cz/~xpelanek/publications/mastery-detection.pdf)
 
 - [**Recent error rate (sliding window)**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Adaptivity/struggle__moving_average.js)
-    - (https://www.fi.muni.cz/~xpelanek/publications/mastery-detection.pdf)
+    - **Description:**
+        - (https://www.fi.muni.cz/~xpelanek/publications/mastery-detection.pdf)
