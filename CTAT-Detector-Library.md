@@ -2,9 +2,18 @@
 
 All detectors below can be found [here](https://github.com/d19fe8/CTAT-detector-plugins/tree/master/HTML/Assets/Detectors/Adaptivity).
 
-- [**Gaming-the-system detector**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Adaptivity/gaming.js)
+**Gaming-the-system detectors**
+
+- [**Cross-system detector of gaming-the-system**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Adaptivity/gaming.js)
     - **Description:** Cross-system gaming detector from Luc Paquette, Michal Moskal, and Ryan Baker
         - [Paquette, L., Baker, R. S., Carvalho, A. D., & Ocumpaugh, J. (2015). Cross-System Transfer of Machine Learned and Knowledge Engineered Models of Gaming the System. Lecture Notes in Computer Science User Modeling, Adaptation and Personalization, 183-194. doi:10.1007/978-3-319-20267-9_15](http://www.columbia.edu/~rsb2162/UMAP-2015_submission_80.pdf)
+
+- **Gaming-the-system**
+    - **Description:** [coming soon]
+
+***
+
+**Detectors of student help-seeking behavior**
 
 - [**Help model**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Adaptivity/help_model.js)
     - **Description:** \[The Help Model from Vincent Aleven, Bruce McLaren, Ido Roll, et al., (e.g., see Aleven et al., 2006; 2015)\]
@@ -18,11 +27,24 @@ All detectors below can be found [here](https://github.com/d19fe8/CTAT-detector-
     - **Free parameters:** note that this demo version has some free parameters that can be tuned (e.g., thresholds on the duration that must elapse between attempts in the tutor in order for an attempt to be flagged as "deliberate")
     - **Outputs:** strings representing assessments of students' help-seeking behavior (e.g., hint avoidance, non-deliberate attempts, hint abuse, as well as 'acceptable' and 'preferred' hint-use according to a normative model of hint use)
 
+***
+
+**Bayesian Knowledge Tracing**
+
 - [**Bayesian Knowledge Tracing (BKT)**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Adaptivity/BKT.js)
+
+
+***
+
+**Detectors of unproductive persistence**
 
 - [**Wheel Spinning**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Adaptivity/critical_struggle.js)
     - A sliding window variant on the wheel spinning detector proposed by Beck and Gong.
         - [Beck, J. E., & Gong, Y. (2013, July). Wheel-spinning: Students who fail to master a skill. In International Conference on Artificial Intelligence in Education (pp. 431-440). Springer, Berlin, Heidelberg](http://users.wpi.edu/~ygong/papers/Wheel-Spinning:%20%20Students%20Who%20Fail%20to%20Master%20a%20Skill%20-%20AIED%202013.pdf)
+
+- **Predictive Stablity**: [coming soon]
+
+***
 
 - [**Idle**](https://github.com/d19fe8/CTAT-detector-plugins/blob/master/HTML/Assets/Detectors/Adaptivity/idle.js)
     - **Description:** outputs alerts in response to fixed, user-specified thresholds on student idle time
