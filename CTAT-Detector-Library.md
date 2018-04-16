@@ -42,7 +42,11 @@ All detectors below can be found [here](https://github.com/d19fe8/CTAT-detector-
     - A sliding window variant on the wheel spinning detector proposed by Beck and Gong.
         - [Beck, J. E., & Gong, Y. (2013, July). Wheel-spinning: Students who fail to master a skill. In International Conference on Artificial Intelligence in Education (pp. 431-440). Springer, Berlin, Heidelberg](http://users.wpi.edu/~ygong/papers/Wheel-Spinning:%20%20Students%20Who%20Fail%20to%20Master%20a%20Skill%20-%20AIED%202013.pdf)
 
-- **Predictive Stablity**: [coming soon]
+- **Predictive Similarity**:
+    - **Description:** [coming soon]
+
+- **Predictive Stability**:
+    - **Description:** [coming soon]
 
 ***
 
